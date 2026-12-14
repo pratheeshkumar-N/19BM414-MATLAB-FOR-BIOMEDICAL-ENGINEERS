@@ -8,7 +8,7 @@ No external dataset is required. Inputs are heart rate, time step, time constant
 pressure.
 
 ## INPUT FILE / PARAMETERS
-Variable(s): 
+Variable(s):  
 1. HR=72; % beats/min
 2. tau=0.20; % time constant (s)
 3. Tend=10; % simulation time
