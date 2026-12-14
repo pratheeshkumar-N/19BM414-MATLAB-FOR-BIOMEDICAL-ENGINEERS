@@ -7,7 +7,7 @@ To simulate simplified negative-feedback regulation of blood pressure and study 
 No external dataset is required. Inputs are reference BP, initial BP, controller gain, time constant and 
 disturbance.
 
-## INPUT FILE / PARAMETERS
+## INPUT FILE / PARAMETERS 
 Variable(s): 
 1. dt=0.01;
 2. t=0:dt:60;
