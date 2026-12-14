@@ -42,5 +42,5 @@
     8. ROI maximum intensity: 110.55 HU
 
 ## RESULT
-    The experiment was performed successfully using MATLAB. The input was processed according to the 
+    The experiment was performed successfully using MATLAB.The input was processed according to the 
     stated method and the expected biomedical output was obtained.
