@@ -38,5 +38,5 @@ approaches to image segmentation.
 The experiment was performed successfully using MATLAB. The input was processed according to the 
 stated method and the expected biomedical output was obtained.
 ## FINAL VALUE:
-1. Thresholding segmented area = 1139 pixels
-2. Region-growing segmented area = 1121 pixels
+1. Thresholding segmented area = 1139 pixels.
+2. Region-growing segmented area = 1121 pixels.
