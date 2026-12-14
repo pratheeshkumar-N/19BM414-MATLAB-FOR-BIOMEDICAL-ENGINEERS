@@ -17,7 +17,7 @@ integration further enhance the QRS complexes before peak detection.
 ## PROCEDURE
 1. Load the ECG and inspect its duration and amplitude.
 2. Remove the DC component.
-3. Design and apply a 5–15 Hz Butterworth band-pass filter
+3. Design and apply a 5–15 Hz Butterworth band-pass filter.
 4. Differentiate and square the filtered ECG.
 5. Apply a 150 ms moving-window integration.
 6. Detect QRS candidates using minimum height and minimum distance.
