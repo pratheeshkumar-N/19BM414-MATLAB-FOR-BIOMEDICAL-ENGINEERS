@@ -10,7 +10,7 @@ named Disease. Example: biomedical_dataset.csv.
 ## INPUT FILE / PARAMETERS
 File name / model: biomedical_dataset.csv 
 
-## THEORY / PRINCIPLE
+## THEORY / PRINCIPLE 
 Biomedical classification uses measured features to predict predefined classes. This experiment 
 demonstrates data cleaning, missing-value imputation, train/test separation, decision-tree training, 
 prediction and performance evaluation.
