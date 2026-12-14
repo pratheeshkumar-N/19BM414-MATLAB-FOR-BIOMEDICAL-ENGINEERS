@@ -21,7 +21,7 @@ estimates the power in each band.
 ## PROCEDURE:
 1.  Load the EEG channel.
 2.  Remove trend from the signal.
-3.  Estimate PSD using Welch's method
+3.  Estimate PSD using Welch's method.
 4.  Define the five frequency bands.
 5.  Integrate PSD inside each band.
 6.  Plot absolute and relative band power.
