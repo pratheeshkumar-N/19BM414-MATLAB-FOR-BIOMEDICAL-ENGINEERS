@@ -13,7 +13,7 @@ File name / model:Simulink model / MATLAB script
   Simulink represents dynamic systems as connected blocks. The model contains a reference input, error 
 summation, proportional controller, physiological plant, sensor feedback and Scope.
 
-## PROCESSING FLOWCHART:
+## PROCESSING FLOWCHART: 
 <img width="1900" height="532" alt="image" src="https://github.com/user-attachments/assets/1da4c8c8-f8b1-4457-84a0-62d8fe91774b" />
 
 ## PROCEDURE:
